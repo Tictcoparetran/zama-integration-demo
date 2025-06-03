@@ -1,1 +1,2 @@
 2025-06-01T10:00:00 - Initial commit with README
+2025-06-02T11:00:00 - Add basic project structure: src/, docs/, examples/
