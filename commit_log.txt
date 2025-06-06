@@ -1,3 +1,4 @@
 2025-06-01T10:00:00 - Initial commit with README
 2025-06-02T11:00:00 - Add basic project structure: src/, docs/, examples/
 2025-06-03T12:00:00 - Add .gitignore file
+2025-06-05T10:00:00 - Create initial zama_client.py
