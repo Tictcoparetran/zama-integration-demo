@@ -7,3 +7,4 @@
 2025-06-10T10:15:00 - Add example script in examples/demo.py
 2025-06-13T13:00:00 - Add error handling in zama_client.py
 2025-06-15T16:45:00 - Improve logging and formatting
+2025-06-18T11:20:00 - Add Dockerfile for containerization
